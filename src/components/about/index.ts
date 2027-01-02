@@ -1,0 +1,10 @@
+export { AboutHero } from './AboutHero';
+export { WhoWeAre } from './WhoWeAre';
+export { JourneyTimeline } from './JourneyTimeline';
+export { MissionVision } from './MissionVision';
+export { BusinessHighlights } from './BusinessHighlights';
+export { ProductCategories } from './ProductCategories';
+export { WhyChooseUs } from './WhyChooseUs';
+export { FounderSection } from './FounderSection';
+export { CommitmentSection } from './CommitmentSection';
+export { AboutCTA } from './AboutCTA';

@@ -1,0 +1,6 @@
+{
+  "name": "Aap Ka Bazar Header",
+  "description": "Responsive ecommerce header component for Aap Ka Bazar supermarket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+export { ServicesHero } from './ServicesHero';
+export { ServicesOverview } from './ServicesOverview';
+export { GroceryServices } from './GroceryServices';
+export { FoodServices } from './FoodServices';
+export { PersonalCareServices } from './PersonalCareServices';
+export { HomeEssentials } from './HomeEssentials';
+export { OnlineShopping } from './OnlineShopping';
+export { DeliveryPickup } from './DeliveryPickup';
+export { WhyChooseServices } from './WhyChooseServices';
+export { ServicesCTA } from './ServicesCTA';

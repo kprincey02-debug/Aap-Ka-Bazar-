@@ -1,0 +1,15 @@
+export { HeroSection } from './HeroSection';
+export { TrustHighlights } from './TrustHighlights';
+export { CategoriesSection } from './CategoriesSection';
+export { AboutPreview } from './AboutPreview';
+export { FeaturedProducts } from './FeaturedProducts';
+export { OffersBanner } from './OffersBanner';
+export { ServicesSection } from './ServicesSection';
+export { WhyChooseUs } from './WhyChooseUs';
+export { PopularBrands } from './PopularBrands';
+export { GallerySection } from './GallerySection';
+export { MembershipCTA } from './MembershipCTA';
+export { ContactPreview } from './ContactPreview';
+export { Footer } from './Footer';
+export { WhatsAppButton } from './WhatsAppButton';
+export { ChatbotWidget } from './ChatbotWidget';
